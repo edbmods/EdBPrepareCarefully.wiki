@@ -1,5 +1,7 @@
 # How To Install the Mod
 
+Only install this release if you're comfortable with manual installs of RimWorld mods.
+
 1. Go to the Releases page to download the latest version of the mod.
 1. Download the zip file whose name looks like this `EdBPrepareCarefully-1.x.y.zip`. The version numbers in the name will match the name of the most recent release. Ignore the "Source Code" links. You don't need those if you're just trying to install the mod.
 1. Find your RimWorld Mods directory.
