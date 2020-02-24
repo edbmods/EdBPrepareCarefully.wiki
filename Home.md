@@ -1,0 +1,7 @@
+# How To Install the Mod
+
+1. Go to the Releases page to download the latest version of the mod.
+1. Download the zip file whose name looks like this `EdBPrepareCarefully-1.x.y.zip`. The version numbers in the name will match the name of the most recent release. Ignore the "Source Code" links. You don't need those if you're just trying to install the mod.
+1. Find your RimWorld Mods directory.
+1. Extract the contents of the downloaded zip into the Mods directory. Make sure that you don't accidentally "double-extract" the contents. You should have a Mods/EdBPrepareCarefully directory, not a Mods/EdBPrepareCarefully/EdBPrepareCarefully directory.
+1. When you start the game, be sure to enable the "EdB Prepare Carefully" mod from the Mods page.
